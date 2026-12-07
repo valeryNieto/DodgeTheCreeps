@@ -1,0 +1,28 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1796686842
+hud.gd::GDScript::5900273040317140657::1796667053::0::1::::<>CanvasLayer<><>0<>0<><>::
+hud.tscn::PackedScene::-1::1796667053::0::1::::<><><>0<>0<><>::res://hud.gd<>res://fonts/Xolonium-Regular.ttf
+LEEME.txt::TextFile::-1::1796667053::0::1::::<><><>0<>0<><>::
+main.gd::GDScript::1500078700868093998::1796667053::0::1::::<>Node<><>0<>0<><>::
+main.tscn::PackedScene::-1::1796667053::0::1::::<><><>0<>0<><>::res://main.gd<>res://mob.tscn<>res://player.tscn<>res://hud.tscn<>res://art/House In a Forest Loop.ogg<>res://art/gameover.wav
+mob.gd::GDScript::6253421975345218132::1796667053::0::1::::<>RigidBody2D<><>0<>0<><>::
+mob.tscn::PackedScene::-1::1796667053::0::1::::<><><>0<>0<><>::res://mob.gd<>res://art/enemyFlyingAlt_1.png<>res://art/enemyFlyingAlt_2.png<>res://art/enemySwimming_1.png<>res://art/enemySwimming_2.png<>res://art/enemyWalking_1.png<>res://art/enemyWalking_2.png
+player.gd::GDScript::6216695231020414918::1796667053::0::1::::<>Area2D<><>0<>0<><>::
+player.tscn::PackedScene::-1::1796667053::0::1::::<><><>0<>0<><>::res://player.gd<>res://art/playerGrey_up1.png<>res://art/playerGrey_up2.png<>res://art/playerGrey_walk1.png<>res://art/playerGrey_walk2.png
+::res://art/::1796667143
+enemyFlyingAlt_1.png::CompressedTexture2D::6475596570641216397::1796667054::1796667143::1::::<><><>0<>0<>5a6154fb5ad13a17dee7d91b6be12766<>res://.godot/imported/enemyFlyingAlt_1.png-559f599b16c69b112c1b53f6332e9489.ctex::
+enemyFlyingAlt_2.png::CompressedTexture2D::1655603499253232745::1796667054::1796667143::1::::<><><>0<>0<>79c5253d098430588120d227b7dcaedf<>res://.godot/imported/enemyFlyingAlt_2.png-31dc7310eda6e1b721224f3cd932c076.ctex::
+enemySwimming_1.png::CompressedTexture2D::3776630588968848586::1796667054::1796667143::1::::<><><>0<>0<>cedd35c00e748e9bb4c48d87d7cdf174<>res://.godot/imported/enemySwimming_1.png-dd0e11759dc3d624c8a704f6e98a3d80.ctex::
+enemySwimming_2.png::CompressedTexture2D::1706213250343864116::1796667054::1796667143::1::::<><><>0<>0<>bf3d09f98e06e7a50c0d3da26a573b68<>res://.godot/imported/enemySwimming_2.png-4c0cbc0732264c4ea3290340bd4a0a62.ctex::
+enemyWalking_1.png::CompressedTexture2D::5535576093766625815::1796667054::1796667143::1::::<><><>0<>0<>98e8a87f63b754eb424fac0d9324f79e<>res://.godot/imported/enemyWalking_1.png-5af6eedbe61b701677d490ffdc1e6471.ctex::
+enemyWalking_2.png::CompressedTexture2D::1935753070189899297::1796667054::1796667143::1::::<><><>0<>0<>fdcf58fecde0ed317e600e77dcbab6fc<>res://.godot/imported/enemyWalking_2.png-67c480ed60c35e95f5acb0436246b935.ctex::
+gameover.wav::AudioStreamWAV::1341442281983134212::1796667054::1796667143::1::::<><><>0<>0<>a24bd3beeffdbb8924ca2514025b8274<>res://.godot/imported/gameover.wav-98c95c744b35280048c2bd093cf8a356.sample::
+House In a Forest Loop.ogg::AudioStreamOggVorbis::1276095455983727340::1796667054::1796667143::1::::<><><>0<>0<>fb458421ab8099de535a9095e53820e5<>res://.godot/imported/House In a Forest Loop.ogg-1a6a72ae843ad792b7039931227e8d50.oggvorbisstr::
+playerGrey_up1.png::CompressedTexture2D::763595047388104653::1796667054::1796667143::1::::<><><>0<>0<>4fc89db093ef260607efd8d073adec81<>res://.godot/imported/playerGrey_up1.png-6bd114d0a6beac91f48e3a7314d44564.ctex::
+playerGrey_up2.png::CompressedTexture2D::5111583516285893541::1796667054::1796667143::1::::<><><>0<>0<>e27049534960ad5fea81ae75a050b6ea<>res://.godot/imported/playerGrey_up2.png-d6aba85f5f2675ebc7045efa7552ee79.ctex::
+playerGrey_walk1.png::CompressedTexture2D::1822773042577048073::1796667054::1796667143::1::::<><><>0<>0<>3254881ed9ad3b9522b75f6486e8dd61<>res://.godot/imported/playerGrey_walk1.png-c4773fe7a7bf85d7ab732eb4458c2742.ctex::
+playerGrey_walk2.png::CompressedTexture2D::2009345906339039790::1796667054::1796667143::1::::<><><>0<>0<>851c26c94ec28e13db8d8683a5df6b90<>res://.godot/imported/playerGrey_walk2.png-34d2d916366100182d08037c51884043.ctex::
+::res://fonts/::1796667143
+FONTLOG.txt::TextFile::-1::1796667053::0::1::::<><><>0<>0<><>::
+LICENSE.txt::TextFile::-1::1796667054::0::1::::<><><>0<>0<><>::
+Xolonium-Regular.ttf::FontFile::2852787775084712022::1796667053::1796667143::1::::<><><>0<>0<>8c2ab1ff5bef22361d2c83fdd500a4d3<>res://.godot/imported/Xolonium-Regular.ttf-bc2981e3069cff4c34dd7c8e2bb73fba.fontdata::

@@ -1,0 +1,19 @@
+DODGE THE CREEPS - Tu primer juego 2D en Godot
+==============================================
+
+Cómo abrirlo:
+1. Descomprime esta carpeta.
+2. Abre Godot 4 (versión 4.5 o más nueva recomendada).
+3. En el Administrador de Proyectos pulsa "Importar" y elige el archivo project.godot.
+4. Pulsa F5 (o el botón ▶) para jugar.
+
+Controles:
+- Flechas o W A S D para moverte.
+- Enter o el botón "Jugar" para empezar.
+
+Archivos:
+- main.tscn / main.gd     -> escena principal: aparecen los enemigos y se cuenta el puntaje
+- player.tscn / player.gd -> el jugador
+- mob.tscn / mob.gd       -> los enemigos ("creeps")
+- hud.tscn / hud.gd       -> puntaje, mensajes y botón de inicio
+- art/ y fonts/           -> imágenes, música y fuente oficiales del tutorial
